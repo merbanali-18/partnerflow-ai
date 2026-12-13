@@ -3,7 +3,7 @@
    Never put a Supabase service_role key or other secret in this file. */
 window.PARTNERFLOW_CONFIG = {
   supabaseUrl: "https://qntlommfcjlocktqzcsg.supabase.co",
-  supabaseAnonKey: "PASTE_YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY_HERE",
+  supabaseAnonKey: "sb_publishable_oEb13WJhjqlfBH5hl6oidw_VSLFQN03",
   n8nWebhookUrl: "https://drivers-manor-many-mlb.trycloudflare.com/webhook/sally-webhook",
   tableName: "Partner"
 };
