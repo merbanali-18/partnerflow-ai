@@ -146,4 +146,5 @@
   $("searchInput").addEventListener("input",render);$("statusFilter").addEventListener("change",render);$("priorityFilter").addEventListener("change",render);
   document.addEventListener("click",e=>{const b=e.target.closest("[data-review]");if(b)updateReview(b.dataset.id,b.dataset.review);const go=e.target.closest("[data-open-review]");if(go)switchView("reviews");});
   render();
+  loadLive().catch(e=>showToast("Live connection failed: "+e.message));
 })();
