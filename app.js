@@ -1,15 +1,8 @@
 (() => {
   const cfg = window.PARTNERFLOW_CONFIG || {};
   const $ = (id) => document.getElementById(id);
-  const demoRecords = [
-    {enquiry_id:"PF-1042",full_name:"Maya Chen",business_email:"maya@northstarlabs.example",company_name:"Northstar Labs",country:"United States",enquiry_type:"Technology",estimated_budget:"$15,000–$25,000",ai_priority:"High",ai_category:"Technology partnership",review_status:"Pending",created_at:"2026-12-13",partnership_details:"Looking to integrate an AI-powered analytics layer into our partner platform."},
-    {enquiry_id:"PF-1041",full_name:"Oliver Grant",business_email:"oliver@cedarandco.example",company_name:"Cedar & Co.",country:"United Kingdom",enquiry_type:"Distribution",estimated_budget:"$5,000–$10,000",ai_priority:"Medium",ai_category:"Distribution",review_status:"Pending",created_at:"2026-12-12",partnership_details:"Exploring regional distribution opportunities for our new product line."},
-    {enquiry_id:"PF-1040",full_name:"Aisha Rahman",business_email:"aisha@brightpath.example",company_name:"BrightPath Retail",country:"United Arab Emirates",enquiry_type:"Strategic partnership",estimated_budget:"$25,000+",ai_priority:"High",ai_category:"Strategic partnership",review_status:"Approved",created_at:"2026-12-11",partnership_details:"Interested in a joint go-to-market pilot across two retail markets."},
-    {enquiry_id:"PF-1039",full_name:"Lucas Meyer",business_email:"lucas@fieldwork.example",company_name:"Fieldwork Studio",country:"Germany",enquiry_type:"Reseller",estimated_budget:"$2,500–$5,000",ai_priority:"Low",ai_category:"Reseller",review_status:"More information",created_at:"2026-12-10",partnership_details:"Would like reseller terms and onboarding documentation."},
-    {enquiry_id:"PF-1038",full_name:"Sofia Patel",business_email:"sofia@orbithealth.example",company_name:"Orbit Health",country:"Canada",enquiry_type:"Technology",estimated_budget:"$10,000–$15,000",ai_priority:"Medium",ai_category:"Technology partnership",review_status:"Pending",created_at:"2026-12-09",partnership_details:"Seeking a secure data integration partner for a pilot."},
-    {enquiry_id:"PF-1037",full_name:"Ethan Brooks",business_email:"ethan@monopeak.example",company_name:"MonoPeak",country:"Australia",enquiry_type:"Other",estimated_budget:"Not specified",ai_priority:"Low",ai_category:"General enquiry",review_status:"Rejected",created_at:"2026-12-08",partnership_details:"General vendor introduction; outside current partnership focus."}
-  ];
-  let records = [...demoRecords];
+  const demoRecords = [];
+  let records = [];
   let liveMode = false;
   let supabase = null;
   let toastTimer;
