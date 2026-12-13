@@ -146,5 +146,14 @@
   $("searchInput").addEventListener("input",render);$("statusFilter").addEventListener("change",render);$("priorityFilter").addEventListener("change",render);
   document.addEventListener("click",e=>{const b=e.target.closest("[data-review]");if(b)updateReview(b.dataset.id,b.dataset.review);const go=e.target.closest("[data-open-review]");if(go)switchView("reviews");});
   render();
-  loadLive().catch(e=>showToast("Live connection failed: "+e.message));
+  loadLive().catch(e=>{
+    const msg="Supabase connection failed: "+(e&&e.message?e.message:String(e));
+    $("connectionLabel").textContent="Connection failed";
+    $("connectionHint").textContent=msg;
+    $("modePill").innerHTML='<i></i> CONNECTION ERROR';
+    $("demoNotice").classList.remove("hidden");
+    $("demoNotice").querySelector("strong").textContent="Supabase connection failed";
+    $("demoNotice").querySelector("span:not(.notice-icon):not(.demo-tag)").textContent=msg;
+    showToast(msg);
+  });
 })();
